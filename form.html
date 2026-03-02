@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>FORM</title>
+</head>
+
+<body>
+<form onsubmit="return validateform()">
+    name <input type="text" id="name" placeholder="name"><br>
+    phoneno <input type="tel" id="num" placeholder="phoneno"><br>
+    email <input type="email" id="email" placeholder="email"><br>
+    password <input type="password" id="password" placeholder="password"><br>
+    <input type="submit" value="Submit">
+</form>
+
+<script>
+function validateform() {
+    let name = document.getElementById("name").value;
+    let phoneno = document.getElementById("num").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if (name === "" || phoneno === "" || email === "" || password === "") {
+        alert("Fill all the fields");
+        return false;
+    }
+
+    return true;
+}
+</script>
+</body>
+</html>
+
+
